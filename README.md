@@ -6,25 +6,24 @@
 
 ## Authors
 
-Sujan Balami ^a,b,c^, Fang-Yuan Hua ^d^, Yu-Xuan Mo ^a,b,c^, Xian-Meng Shi ^a,b,c,d^, Hai-Xia Hu ^a,b,f^, Yue-Hua Hu ^a,b,c^, Gbadamassi G. O. Dossa ^a,b,c^, Chaeho Byun ^g^, Liang Song ^a,b,c,\*^
-
+Sujan Balami<sup>a,b,c</sup>, Fang-Yuan Hua<sup>d</sup>, Yu-Xuan Mo<sup>a,b,c</sup>, Xian-Meng Shi<sup>a,b,c,d</sup>, Hai-Xia Hu<sup>a,b,f</sup>, Yue-Hua Hu<sup>a,b,c</sup>, Gbadamassi G. O. Dossa<sup>a,b,c</sup>, Chaeho Byun<sup>g</sup>, Liang Song<sup>a,b,c,*</sup>
 ------------------------------------------------------------------------
 
 ## Affiliations
 
-^a^ State Key Laboratory of Plant Diversity and Specialty Crops, Xishuangbanna Tropical Botanical Garden, Chinese Academy of Sciences, Mengla, Yunnan 666303, China
+<sup>a</sup> State Key Laboratory of Plant Diversity and Specialty Crops, Xishuangbanna Tropical Botanical Garden, Chinese Academy of Sciences, Mengla, Yunnan 666303, China
 
-^b^ Laboratory of Tropical Forest Ecology, Xishuangbanna Tropical Botanical Garden, Chinese Academy of Sciences, Mengla, Yunnan 666303, China
+<sup>b</sup> Laboratory of Tropical Forest Ecology, Xishuangbanna Tropical Botanical Garden, Chinese Academy of Sciences, Mengla, Yunnan 666303, China
 
-^c^ Yunnan Key Laboratory of Forest Ecosystem Stability and Global Change, Xishuangbanna Tropical Botanical Garden, Chinese Academy of Sciences, Yunnan 666303, China
+<sup>c</sup> Yunnan Key Laboratory of Forest Ecosystem Stability and Global Change, Xishuangbanna Tropical Botanical Garden, Chinese Academy of Sciences, Yunnan 666303, China
 
-^d^ Institute of Ecology and Key Laboratory for Earth Surface Processes of the Ministry of Education, College of Urban and Environmental Sciences, Peking University, Beijing 100871, China
+<sup>d</sup> Institute of Ecology and Key Laboratory for Earth Surface Processes of the Ministry of Education, College of Urban and Environmental Sciences, Peking University, Beijing 100871, China
 
-^e^ College of Biology and Food, Shangqiu Normal University, Henan 476000, China
+<sup>e</sup> College of Biology and Food, Shangqiu Normal University, Henan 476000, China
 
-^f^ University of Chinese Academy of Sciences, Beijing 100049, China
+<sup>f</sup> University of Chinese Academy of Sciences, Beijing 100049, China
 
-^g^ Department of Biological Sciences, Gyeongkuk National University, Andong 36729, Republic of Korea
+<sup>g</sup> Department of Biological Sciences, Gyeongkuk National University, Andong 36729, Republic of Korea
 
 ------------------------------------------------------------------------
 
